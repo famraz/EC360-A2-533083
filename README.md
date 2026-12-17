@@ -2,17 +2,16 @@
 
 ## Project
 QuickCart Microservices: Assignment 2 for EC360 Software Engineering.
-Demonstrates Agile Scrum planning in Jira, a Git feature-branch workflow, and GitHub–Jira integration.
+Demonstrates Agile Scrum planning in Jira, a Git feature-branch workflow, and GitHubâ€“Jira integration.
 
 ## Author
 - Name: FatimaRaza
-- Student ID: 533083
 - Class: DE-46 (A), Fall 2026
 - Department of Computer & Software Engineering, CEME, NUST
 
 ## Jira Project
 - Project: QuickCart Microservices (Key: QM)
-- Story implemented in this repo: QM-5 – Customer Registration with Email Verification
+- Story implemented in this repo: QM-5 â€“ Customer Registration with Email Verification
 
 ## Repository Structure
 - `README.md`: project documentation
