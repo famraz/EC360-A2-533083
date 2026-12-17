@@ -7,7 +7,6 @@ Demonstrates Agile Scrum planning in Jira, a Git feature-branch workflow, and Gi
 ## Author
 - Name: FatimaRaza
 - Class: DE-46 (A), Fall 2026
-- Department of Computer & Software Engineering, CEME, NUST
 
 ## Jira Project
 - Project: QuickCart Microservices (Key: QM)
